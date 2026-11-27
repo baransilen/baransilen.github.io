@@ -1,6 +1,7 @@
 baseURL = 'https://baransilen.com/'
 locale = 'tr-tr'
 defaultContentLanguage = 'tr'
+timeZone = 'Europe/Istanbul'   # saatsiz tarihler Türkiye saatine göre yorumlanır
 title = 'Baran Silen'
 enableRobotsTXT = true
 
