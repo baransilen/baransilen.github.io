@@ -1,0 +1,10 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<ul class="tag-cloud">
+  {{- range .Data.Terms.ByCount }}
+  <li><a href="{{ .Page.RelPermalink }}">#{{ .Page.LinkTitle }}</a> <span class="count">{{ .Count }}</span></li>
+  {{- else }}
+  <li class="empty">Henüz etiket yok.</li>
+  {{- end }}
+</ul>
+{{ end }}

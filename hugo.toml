@@ -1,0 +1,33 @@
+baseURL = 'https://baransilen.com/'
+locale = 'tr-tr'
+defaultContentLanguage = 'tr'
+title = 'Baran Silen'
+enableRobotsTXT = true
+
+[params]
+  description = 'Oracle performansı, BI ve sigorta veri ambarı üzerine sahadan notlar.'
+  author = 'Baran Silen'
+
+[taxonomies]
+  etiket = 'etiketler'
+
+[[menus.main]]
+  name = 'Yazılar'
+  pageRef = '/yazilar'
+  weight = 10
+
+[[menus.main]]
+  name = 'Etiketler'
+  pageRef = '/etiketler'
+  weight = 20
+
+[[menus.main]]
+  name = 'Hakkımda'
+  pageRef = '/hakkimda'
+  weight = 30
+
+[markup.highlight]
+  noClasses = false
+
+[markup.goldmark.renderer]
+  unsafe = false

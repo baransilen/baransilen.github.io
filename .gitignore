@@ -1,0 +1,9 @@
+public/
+resources/_gen/
+.hugo_build.lock
+
+# Taslak yazılar herkese açık depoya girmez
+taslaklar/
+
+# Yerel araç ayarları
+.claude/

@@ -1,0 +1,22 @@
+{{ define "main" }}
+<article class="post">
+  <header>
+    <h1>{{ .Title }}</h1>
+    {{- if eq .Section "yazilar" }}
+    <div class="meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
+      · {{ .ReadingTime }} dk okuma
+      {{- if .Draft }} · <span class="badge">taslak</span>{{ end }}
+    </div>
+    {{- end }}
+  </header>
+  <div class="content">
+    {{ .Content }}
+  </div>
+  {{- with .GetTerms "etiketler" }}
+  <footer class="tags">
+    {{- range . }}<a href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>{{ end }}
+  </footer>
+  {{- end }}
+</article>
+{{ end }}

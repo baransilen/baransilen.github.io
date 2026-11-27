@@ -1,0 +1,16 @@
+{{- /* Beklenen bağlam: sayfa listesi */ -}}
+<ul class="post-list">
+  {{- range . }}
+  <li>
+    <a class="post-link" href="{{ .RelPermalink }}">{{ .Title }}</a>
+    {{- if .Draft }} <span class="badge">taslak</span>{{ end }}
+    <div class="meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
+      · {{ .ReadingTime }} dk okuma
+    </div>
+    {{- with .Description }}<p class="excerpt">{{ . }}</p>{{ end }}
+  </li>
+  {{- else }}
+  <li class="empty">Henüz yazı yok.</li>
+  {{- end }}
+</ul>

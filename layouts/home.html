@@ -1,0 +1,7 @@
+{{ define "main" }}
+<section class="intro">
+  {{ .Content }}
+</section>
+<h2 class="section-title">Son yazılar</h2>
+{{ partial "post-list.html" (first 10 (where site.RegularPages "Section" "yazilar").ByDate.Reverse) }}
+{{ end }}

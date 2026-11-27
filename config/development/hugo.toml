@@ -1,0 +1,9 @@
+# Yalnızca yerel önizlemede (hugo server) geçerli.
+# taslaklar/ klasörü depoya girmez; burada yazılar bölümüne bağlanır ki önizlemede görünsün.
+[module]
+  [[module.mounts]]
+    source = 'content'
+    target = 'content'
+  [[module.mounts]]
+    source = 'taslaklar'
+    target = 'content/yazilar'
